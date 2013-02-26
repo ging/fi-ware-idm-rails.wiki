@@ -1,1 +1,1 @@
-Welcome to the fi-ware-idm wiki!
+[[API]]
