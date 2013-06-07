@@ -27,7 +27,7 @@ Content-Type: application/json
 ## Get client information and roles
 
 ```
-GET /user?token=2YotnFZFEjr1zCsicMWpAA
+GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
 ```
 
 ```
