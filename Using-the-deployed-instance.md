@@ -1,6 +1,10 @@
 There is already a deployed instance of the FI-WARE IdM available at https://idm.lab.fi-ware.eu/
 
+## Register your account
+
 In order to start using the FI-WARE IdM, [you must first register your own account](https://idm.lab.fi-ware.eu/users/sign_up).
+
+## Register your application
 
 The next step is [registering you own application](https://idm.lab.fi-ware.eu/site/clients/new). The `Callback URL` attribute is a mandatory parameter used in OAuth2 authentication. The IdM provides you with a `Client ID` and a `Client Secret` which are used in OAuth2
 
