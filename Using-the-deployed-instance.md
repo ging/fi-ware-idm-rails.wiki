@@ -20,10 +20,11 @@ GET /authorize?response_type=code&client_id=1&state=xyz
 Host: idm.lab.fi-ware.eu
 ```
 
+The `response_type` attribute is mandatory and must be set to `code`. The `client_id` attribute is the one provided by the FI-WARE IdM upon application registration. The `redirect_uri` attribute must match the `Callback URL` attribute provided to the IdM within the application registration.
+
 ```http
 HTTP/1.1 302 Found
-Location: https://client.example.com/callback_url?code=SplxlOBeZQQYbYS6WxSbIA
-&state=xyz
+Location: https://client.example.com/callback_url?code=SplxlOBeZQQYbYS6WxSbIA&state=xyz
 ```
 
 ### Get Access Token Request
@@ -37,6 +38,8 @@ Content-Type: application/x-www-form-urlencoded
 grant_type=authorization_code&code=SplxlOBeZQQYbYS6WxSbIA
 &redirect_uri=https%3A%2F%2Fclient%2Eexample%2Ecom%2Fcallback_url
 ```
+
+The `Authorization Basic` header is built with the `Client ID` and `Client Secret` credentials provided by the FI-WARE IdM. The `redirect_uri` parameter must match the `Callback URL` attribute provided in the application registration.
 
 ```http
 HTTP/1.1 200 OK
