@@ -1,6 +1,6 @@
 There is already a deployed instance of the FI-WARE IdM available at https://idm.lab.fi-ware.eu/
 
-## Register your account
+## Register your user account
 
 In order to start using the FI-WARE IdM, [you must first register your own account](https://idm.lab.fi-ware.eu/users/sign_up).
 
