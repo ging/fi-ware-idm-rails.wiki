@@ -54,3 +54,28 @@ Pragma: no-cache
     "refresh_token":"tGzv3JOkF0XG5Qx2TlKWIA",
 }
 ```
+
+## Get user information and roles
+
+```
+GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
+```
+
+```
+{
+  slug: "demo",
+  id: 1,
+  name: "Demo user",
+  email: "demo@fi-ware.eu",
+  roles: [
+    {
+      id: 1,
+      name: "Admin"
+    },
+    {
+      id: 7
+      name: "Ticket manager"
+    }
+  ]
+}
+```
