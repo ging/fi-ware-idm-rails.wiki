@@ -80,7 +80,7 @@ GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
   organizations: [
     {
        id: 1,
-       name: "Universidad Politecnica de Madrid"
+       name: "Universidad Politecnica de Madrid",
        roles: [
          {
            id: 14,
