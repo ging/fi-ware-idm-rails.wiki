@@ -70,11 +70,23 @@ GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
   roles: [
     {
       id: 1,
-      name: "Admin"
+      name: "Manager"
     },
     {
       id: 7
       name: "Ticket manager"
+    }
+  ],
+  organizations: [
+    {
+       id: 1,
+       name: "Universidad Politecnica de Madrid"
+       roles: [
+         {
+           id: 14,
+           name: "Admin"
+         }
+      ]
     }
   ]
 }
