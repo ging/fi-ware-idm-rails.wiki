@@ -63,7 +63,6 @@ GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
 
 ```
 {
-
   id: 1,
   actorId: 1,
   nickName: "demo",
