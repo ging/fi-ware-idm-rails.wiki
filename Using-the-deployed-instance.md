@@ -65,6 +65,7 @@ GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
 {
   slug: "demo",
   id: 1,
+  actor_id: 1,
   name: "Demo user",
   email: "demo@fi-ware.eu",
   roles: [
@@ -80,6 +81,7 @@ GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
   organizations: [
     {
        id: 1,
+       actor_id: 2,
        name: "Universidad Politecnica de Madrid",
        roles: [
          {
