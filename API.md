@@ -88,7 +88,7 @@ DELETE /users/:id
 ## Get applications from actor (user or organization)
 
 ```
-GET /applications.json?actor_id=1
+GET /applications.json?actor_id=1&access_token=2YotnFZFEjr1zCsicMWpAA
 ```
 
 ```
