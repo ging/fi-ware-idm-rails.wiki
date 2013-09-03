@@ -1,12 +1,12 @@
-There is already a deployed instance of the FI-WARE IdM available at https://idm.lab.fi-ware.eu/
+There is already a deployed instance of the FI-LAB IdM available at https://account.lab.fi-ware.eu/
 
 ## Register your user account
 
-In order to start using the FI-WARE IdM, [you must first register your own account](https://idm.lab.fi-ware.eu/users/sign_up).
+In order to start using the FI-WARE IdM, [you must first register your own account](https://account.lab.fi-ware.eu/users/sign_up).
 
 ## Register your application
 
-The next step is [registering you own application](https://idm.lab.fi-ware.eu/site/clients/new). The `Callback URL` attribute is a mandatory parameter used in OAuth2 authentication. The IdM provides you with a `Client ID` and a `Client Secret` which are used in OAuth2
+The next step is [registering you own application](https://account.lab.fi-ware.eu/site/clients/new). The `Callback URL` attribute is a mandatory parameter used in OAuth2 authentication. The IdM provides you with a `Client ID` and a `Client Secret` which are used in OAuth2
 
 ## OAuth2 Authentication
 
@@ -17,7 +17,7 @@ The FI-WARE IdM complies with the OAuth2 standard described in [RFC 6749](http:/
 ```http
 GET /authorize?response_type=code&client_id=1&state=xyz
 &redirect_uri=https%3A%2F%2Fclient%2Eexample%2Ecom%2Fcallback_url HTTP/1.1
-Host: idm.lab.fi-ware.eu
+Host: account.lab.fi-ware.eu
 ```
 
 The `response_type` attribute is mandatory and must be set to `code`. The `client_id` attribute is the one provided by the FI-WARE IdM upon application registration. The `redirect_uri` attribute must match the `Callback URL` attribute provided to the IdM within the application registration.
@@ -31,7 +31,7 @@ Location: https://client.example.com/callback_url?code=SplxlOBeZQQYbYS6WxSbIA&st
 
 ```http
 POST /token HTTP/1.1
-Host: idm.lab.fi-ware.eu
+Host: account.lab.fi-ware.eu
 Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 Content-Type: application/x-www-form-urlencoded
 
