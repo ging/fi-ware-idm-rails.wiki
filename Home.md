@@ -2,6 +2,6 @@
 
 The UPM FI-WARE Identity Manager GE (IdM) offers user accounts, organizations and applications management.
 
-* [[Using the deployed instance]]
+* [[Using the FI-LAB instance]]
 
 * [[API]]
