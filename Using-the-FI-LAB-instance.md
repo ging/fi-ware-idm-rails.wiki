@@ -63,6 +63,7 @@ GET /user?access_token=2YotnFZFEjr1zCsicMWpAA
 
 ```
 {
+  schemas: ["urn:scim:schemas:core:2.0:User"],
   id: 1,
   actorId: 1,
   nickName: "demo",
