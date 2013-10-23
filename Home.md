@@ -1,6 +1,6 @@
-# FI-WARE Identity Manager GE
+# KeyRock: UPM's FI-WARE Identity Manager GEi
 
-The UPM FI-WARE Identity Manager GE (IdM) offers user accounts, organizations and applications management.
+KeyRock is the UPM FI-WARE Identity Manager GEi (IdM). It offers user accounts, organizations and applications management with OAuth2 support
 
 * [[Using the FI-LAB instance]]
 
