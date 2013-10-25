@@ -7,7 +7,7 @@ You must have an Ubuntu server with ruby and passenger installed.
 
 ## Download the code into your work computer
 
-```bash
+```sh
 git clone https://github.com/ging/fi-ware-idm
 
 cd fi-ware-idm
@@ -17,13 +17,13 @@ cd fi-ware-idm
 
 You must have capistrano installed in your work computer
 
-```bash
+```sh
 gem install capistrano
 ```
 
 There is an deploy configuration example distributed with the code. Copy and configure it with the details of your Ubuntu server:
 
-```bash
+```sh
 cp config/deploy.example.rb config/deploy.rb
 nano config/deploy.rb
 ```
@@ -31,12 +31,12 @@ nano config/deploy.rb
 
 First, you must initialize the capistrano deploy
 
-```bash
+```sh
 cap deploy:setup
 ```
 
 Then, you can deploy new code using:
 
-```bash
+```sh
 cap deploy
 ```
