@@ -5,3 +5,5 @@ KeyRock is the UPM FI-WARE Identity Manager GEi (IdM). It offers user accounts, 
 * [[Using the FI-LAB instance]]
 
 * [[API]]
+
+* [[Installation guide]]
