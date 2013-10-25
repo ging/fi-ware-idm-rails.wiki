@@ -7,7 +7,7 @@ You must have an Ubuntu server with ruby and passenger installed.
 
 ## Download the code into your work computer
 
-```sh
+```
 git clone https://github.com/ging/fi-ware-idm
 
 cd fi-ware-idm
