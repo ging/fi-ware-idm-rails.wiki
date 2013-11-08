@@ -40,3 +40,8 @@ Then, you can deploy new code using:
 ```sh
 cap deploy
 ```
+
+# Ubuntu Server on EC2 or stand-alone server
+
+Follow these lines:
+https://gist.github.com/dirkk0/7377880
