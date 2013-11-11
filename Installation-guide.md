@@ -1,5 +1,7 @@
 KeyRock is a Rails application. There are [several ways to deploy a Rails application](http://rubyonrails.org/deploy), and there are even PaaS services such as [Heroku](https://www.heroku.com/) that can be used to deploy KeyRock.
 
+There is additional information on required packages at https://gist.github.com/dirkk0/7377880
+
 # Ubuntu server
 
 In this guide, we explain the process with an Ubuntu server and Capistrano.
