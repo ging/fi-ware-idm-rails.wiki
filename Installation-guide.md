@@ -1,13 +1,73 @@
 KeyRock is a Rails application. There are [several ways to deploy a Rails application](http://rubyonrails.org/deploy), and there are even PaaS services such as [Heroku](https://www.heroku.com/) that can be used to deploy KeyRock.
 
-There is additional information on required packages at https://gist.github.com/dirkk0/7377880
+## Running KeyRock locally (Ubuntu Server)
 
-# Ubuntu server
+1.Install Ubuntu dependencies
 
-In this guide, we explain the process with an Ubuntu server and Capistrano.
+## 
+
+```
+sudo apt-get install python-software-properties python g++ make
+sudo add-apt-repository ppa:chris-lea/node.js
+sudo apt-get update
+
+sudo apt-get install git ruby1.9.1 ruby1.9.1-dev build-essential openssl libreadline6 libreadline6-dev curl git-core zlib1g zlib1g-dev libssl-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt-dev autoconf libc6-dev ncurses-dev automake libtool bison  subversion pkg-config libmysql-ruby libmysqlclient-dev imagemagick graphicsmagick libmagickwand-dev sendmail-bin nodejs mysql-server
+```
+
+The last one is mysql server so you will need to enter the root password to manage it.
+
+Note: Here you will find instrucctions to install Ruby using rvm:
+https://gist.github.com/dirkk0/7377880
+
+2.Install ruby gems for Rails and Capistrano
+
+```
+sudo gem install capistrano rails
+```
+
+3.Clone de repository and install KeyRock dependencies
+
+```
+git clone https://github.com/ging/fi-ware-idm
+cd fi-ware-idm/
+bundle install
+```
+
+4.Configure the database and populate it
+
+```
+cd config/
+cp database.yml.example database.yml
+```
+
+Edit database.yml file setting your mysql password (the one that you have setted when installing mysql) and the database name for development, test, production (for development it is enough with the first one).
+
+Create the databases in mysql
+
+```
+mysql -u root -p
+> create database db_name
+```
+
+Populate the databases
+
+```
+bundle exec rake db:schema:load
+```
+
+5.Run de server
+
+```
+rails s
+```
+
+Now you can connect to http://localhost:3000 and test it!
+
+## Deploying with Capistrano
+
 You must have an Ubuntu server with ruby and passenger installed.
 
-## Download the code into your work computer
+1.Download the code into your work computer
 
 ```
 git clone https://github.com/ging/fi-ware-idm
@@ -15,35 +75,30 @@ git clone https://github.com/ging/fi-ware-idm
 cd fi-ware-idm
 ```
 
-## Install capistrano
+2.Install capistrano
 
 You must have capistrano installed in your work computer
 
-```sh
+```
 gem install capistrano
 ```
 
 There is an deploy configuration example distributed with the code. Copy and configure it with the details of your Ubuntu server:
 
-```sh
+```
 cp config/deploy.example.rb config/deploy.rb
 nano config/deploy.rb
 ```
-## Deploy to your server
+3.Deploy to your server
 
 First, you must initialize the capistrano deploy
 
-```sh
+```
 cap deploy:setup
 ```
 
 Then, you can deploy new code using:
 
-```sh
+```
 cap deploy
 ```
-
-# Ubuntu Server on EC2 or stand-alone server
-
-Follow these lines:
-https://gist.github.com/dirkk0/7377880
