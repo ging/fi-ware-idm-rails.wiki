@@ -15,7 +15,7 @@ The FI-WARE IdM complies with the OAuth2 standard described in [RFC 6749](http:/
 ### Get Access Code Request
 
 ```http
-GET /authorize?response_type=code&client_id=1&state=xyz
+GET /oauth2/authorize?response_type=code&client_id=1&state=xyz
 &redirect_uri=https%3A%2F%2Fclient%2Eexample%2Ecom%2Fcallback_url HTTP/1.1
 Host: account.lab.fi-ware.org
 ```
@@ -30,7 +30,7 @@ Location: https://client.example.com/callback_url?code=SplxlOBeZQQYbYS6WxSbIA&st
 ### Get Access Token Request
 
 ```http
-POST /token HTTP/1.1
+POST /oauth2/token HTTP/1.1
 Host: account.lab.fi-ware.org
 Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 Content-Type: application/x-www-form-urlencoded
