@@ -71,3 +71,11 @@ GET /applications.json?actor_id=1&access_token=2YotnFZFEjr1zCsicMWpAA
 ```
 GET /v2/ServiceProviderConfigs
 ```
+
+```
+{
+"schemas":["urn:scim:schemas:core:2.0:ServiceProviderConfig"],
+"documentationUrl":"https://tools.ietf.org/html/draft-ietf-scim-core-schema-02",
+"totalUsers":"200","totalOrganizations":"50","totalResources":"250"
+}
+```
