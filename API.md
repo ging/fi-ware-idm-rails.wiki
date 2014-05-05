@@ -45,44 +45,6 @@ GET /users/:id
 GET /user?token=12342134234023437
 ```
 
-## Create a new user
-
-```
-POST /users
-
-{
-  name: "Demo user",
-  email: "demo@fi-ware.eu
-  password: "demonstration"
-}
-```
-
-```
-{
-  id: 1,
-  actorId: 1,
-  nickName: "demo",
-  displayName: "Demo user",
-  email: "demo@fi-ware.eu",
-}
-```
-
-## Update user
-
-```
-PATCH /users/:id
-
-{
-  email: "new@fi-ware.eu
-}
-```
-
-## Delete user
-
-```
-DELETE /users/:id
-```
-
 # Applications
 
 ## Get applications from actor (user or organization)
@@ -100,4 +62,12 @@ GET /applications.json?actor_id=1&access_token=2YotnFZFEjr1zCsicMWpAA
     url:"http://dummy.fi-ware.eu/"
   }
 ]
+```
+
+# SCIM 2.0
+
+## Get service provider configuration
+
+```
+GET /v2/ServiceProviderConfigs
 ```
