@@ -49,10 +49,16 @@ mysql -u root -p
 > create database db_name
 ```
 
-Populate the databases
+Populate the database
 
 ```
-bundle exec rake db:schema:load
+bundle exec rake db:populate
+```
+
+In the case you want to populate a new instance for production, you can use the following task, which will just create an administrator and a demo user.
+
+```
+bundle exec rake db:install
 ```
 
 5.Run de server
