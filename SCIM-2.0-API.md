@@ -1,3 +1,14 @@
+## Authentication and Authorization
+
+The IDM provides several authentication mechanisms. Any of them is valid to access the SCIM 2.0 API.  
+
+* We can access the API using a common web browser from the UI.
+* We can use the session token mechanism, as explained in [https://github.com/ging/fi-ware-idm/blob/master/API.md](https://github.com/ging/fi-ware-idm/blob/master/API.md).
+
+The access to the SCIM 2.0 API is only allowed for administrators, access attempts performed by non-admin users will be responded with HTTP 401 (Unauthorized).
+
+
+
 ## Users SCIM API
 
 ### List users
