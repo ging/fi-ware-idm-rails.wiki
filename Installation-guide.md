@@ -39,7 +39,7 @@ bundle install
 
 ```
 cd config/
-cp database.yml.example database.yml
+cp database.example.yml database.yml
 ```
 
 Edit database.yml file setting your mysql password (the one that you have setted when installing mysql) and the database name for development, test, production (for development it is enough with the first one).
