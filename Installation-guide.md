@@ -51,7 +51,7 @@ Create the databases in mysql
 
 ```
 mysql -u root -p
-> create database db_name
+> create database 'db_name'
 ```
 
 Populate the database
