@@ -76,7 +76,7 @@ Now you can connect to http://localhost:3000 and test it!
 
 ## Deploying with Capistrano
 
-You must have an Ubuntu server with ruby and passenger installed.
+You must have an Ubuntu server with ruby and [passenger](https://www.phusionpassenger.com/documentation_and_support) installed.
 
 1.Download the code into your work computer
 
