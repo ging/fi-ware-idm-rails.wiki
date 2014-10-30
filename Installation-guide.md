@@ -4,6 +4,8 @@ KeyRock is a Rails application. There are [several ways to deploy a Rails applic
 
 1.Install Ubuntu dependencies
 
+Note: the installation of the component must be done by a user with root permissions. 
+
 ## 
 
 ```
