@@ -19,6 +19,8 @@ The last one is mysql server so you will need to create a root password to manag
 Note: Here you will find instrucctions to install Ruby using rvm:
 https://gist.github.com/dirkk0/7377880
 
+Note: If you are going to install Keyrock in another Unix distribution, you can download the same libraries in the specific distribution. 
+
 2.Install ruby gems for Rails and Capistrano
 
 ```
