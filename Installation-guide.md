@@ -7,6 +7,7 @@ KeyRock is a Rails application. There are [several ways to deploy a Rails applic
 ## 
 
 ```
+sudo apt-get update
 sudo apt-get install python-software-properties python g++ make
 sudo add-apt-repository ppa:chris-lea/node.js
 sudo apt-get update
