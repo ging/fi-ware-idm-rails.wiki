@@ -66,6 +66,13 @@ In the case you want to populate a new instance for production, you can use the 
 bundle exec rake db:install
 ```
 
+Note: if you want to disable https and use http, you have to set to false the following param in config/environments/production.rb
+
+```
+# Force all access to the app over SSL, use Strict-Transport-Security, and use secure cookies.
+config.force_ssl = false
+```
+
 5.Run de server
 
 ```
