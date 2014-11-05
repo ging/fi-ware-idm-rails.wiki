@@ -74,6 +74,8 @@ rails s
 
 Now you can connect to http://localhost:3000 and test it!
 
+Note: please, ignore any errors related with "ThinkingSphinx". They corresponds to a dependencie and does not affect this component functionality.
+
 ## Deploying with Capistrano
 
 You must have an Ubuntu server with ruby and [passenger](https://www.phusionpassenger.com/documentation_and_support) installed. The dependencies are the same that the ones explained in the previous section.
