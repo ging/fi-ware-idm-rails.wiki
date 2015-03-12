@@ -39,7 +39,13 @@ grant_type=authorization_code&code=SplxlOBeZQQYbYS6WxSbIA
 &redirect_uri=https%3A%2F%2Fclient%2Eexample%2Ecom%2Fcallback_url
 ```
 
-The `Authorization Basic` header is built with the `Client ID` and `Client Secret` credentials provided by the FI-WARE IdM. The `redirect_uri` parameter must match the `Callback URL` attribute provided in the application registration.
+The `Authorization Basic` header is built with the `Client ID` and `Client Secret` credentials provided by the FI-WARE IdM following the [standard](http://tools.ietf.org/html/rfc2617). So the string will be 
+
+```
+base64(client_id:client_secret)
+```
+
+The `redirect_uri` parameter must match the `Callback URL` attribute provided in the application registration.
 
 ```http
 HTTP/1.1 200 OK
